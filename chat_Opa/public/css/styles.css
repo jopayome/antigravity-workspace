@@ -1,0 +1,147 @@
+/* Tailwind CSS ya maneja el reset, aquí añadimos personalizaciones puntuales */
+
+body {
+    font-family: 'Open Sans', sans-serif;
+    background-color: #f3f4f6;
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+    font-family: 'Montserrat', sans-serif;
+}
+
+.chart-container {
+    position: relative;
+    width: 100%;
+    max-width: 600px;
+    margin-left: auto;
+    margin-right: auto;
+    height: 350px;
+    max-height: 400px;
+}
+
+@media (min-width: 768px) {
+    .chart-container {
+        height: 400px;
+    }
+}
+
+/* Palette: Vibrant & Professional */
+.bg-mpf-blue {
+    background-color: #1e3a8a;
+}
+
+/* Deep Trust Blue */
+.bg-mpf-orange {
+    background-color: #f97316;
+}
+
+/* Vibrant Action Orange */
+.text-mpf-blue {
+    color: #1e3a8a;
+}
+
+.text-mpf-orange {
+    color: #f97316;
+}
+
+/* Efectos de hover adicionales para interactividad */
+.hover\:bg-mpf-orange:hover {
+    background-color: #f97316;
+}
+
+.hover\:text-mpf-orange:hover {
+    color: #f97316;
+}
+
+/* Estilos para el chat generado por IA (Tema Claro/Moderno) */
+.ia-response-content h3 {
+    font-weight: bold;
+    font-size: 1.15rem;
+    margin-top: 1.2rem;
+    margin-bottom: 0.5rem;
+    color: #1e3a8a;
+    /* Azul de MPF */
+}
+
+.ia-response-content p {
+    margin-bottom: 0.85rem;
+    line-height: 1.6;
+    color: #374151;
+    /* Gris oscuro para legibilidad */
+}
+
+.ia-response-content ul {
+    list-style-type: none;
+    /* Quitamos las viñetas normales y usamos un estilo más moderno */
+    padding-left: 0;
+    margin-bottom: 1rem;
+}
+
+.ia-response-content li {
+    position: relative;
+    padding-left: 1.5rem;
+    margin-bottom: 0.5rem;
+    color: #4b5563;
+}
+
+.ia-response-content li::before {
+    content: '→';
+    position: absolute;
+    left: 0;
+    color: #f97316;
+    /* Viñeta naranja */
+    font-weight: bold;
+}
+
+.ia-response-content strong {
+    color: #1e3a8a;
+    /* Textos fuertes en Azul */
+    font-weight: 700;
+}
+
+/* Animaciones de Entrada Suave */
+@keyframes fadeInUp {
+    from {
+        opacity: 0;
+        transform: translateY(15px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.animate-fade-in-up {
+    animation: fadeInUp 0.4s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+}
+
+/* Scrollbar styling para el chat para mejor UI */
+#chat-history::-webkit-scrollbar {
+    width: 8px;
+}
+
+#chat-history::-webkit-scrollbar-track {
+    background: #f1f1f1;
+    border-radius: 8px;
+}
+
+#chat-history::-webkit-scrollbar-thumb {
+    background: #cbd5e1;
+    border-radius: 8px;
+    border: 2px solid #f1f1f1;
+}
+
+#chat-history::-webkit-scrollbar-thumb:hover {
+    background: #94a3b8;
+}
+
+/* Smooth scrolling suave para navegación por anclas */
+html {
+    scroll-behavior: smooth;
+}

@@ -1,0 +1,29 @@
+# General
+.DS_Store
+.localized
+Thumbs.db
+*.log
+*.tmp
+
+# Python (para cualquier proyecto futuro)
+__pycache__/
+*.py[cod]
+*$py.class
+env/
+venv/
+.env
+
+# Node/JS
+node_modules/
+dist/
+build/
+.npm/
+
+# Antigravity (Opcional: puedes querer subir tus skills o no, 
+# yo recomiendo subirlas para que no las pierdas ante un formateo)
+# .agents/skills/  <- No lo bloqueamos para tener respaldo de tus "superpoderes"
+
+# Docker
+.dockerignore
+Dockerfile
+# No ignoramos los Dockerfiles para que sepas como reconstruir todo
